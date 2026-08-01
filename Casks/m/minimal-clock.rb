@@ -17,6 +17,6 @@ cask "minimal-clock" do
   app "Minimal Clock.app"
 
   zap trash: [
-    "~/Library/Preferences/com.minimumclock.minimalClockDesktop.plist",
+    "~/Library/Preferences/com.ImJustIvaan.MimClock.plist",
   ]
 end
