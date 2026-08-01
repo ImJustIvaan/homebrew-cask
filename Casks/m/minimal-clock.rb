@@ -1,6 +1,6 @@
 cask "minimal-clock" do
   version "1.0.0"
-  sha256 "a65067ecab2f31c4fda824f0e4b4666d9baf823fbf522120bc609b9c06be574a"
+  sha256 "1448a640725885b4ad11c758430601b0c95d276e862774b22719f97ce59da15e"
 
   url "https://github.com/ImJustIvaan/Minimal-Clock-Desktop/releases/download/v#{version}/MinimalClock.dmg"
   name "Minimal Clock"
